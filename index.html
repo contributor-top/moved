@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>contributor.top is now contributors.top</title>
+<meta name="description" content="The rankings moved to contributors.top. Paste your old badge code to get the new one.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<main>
+  <p class="brand"><img src="/favicon.svg" width="40" height="40" alt=""><span>contributor<b>s</b>.top</span></p>
+  <h1>We have moved</h1>
+  <p class="lead">The most active GitHub users by country now live at <a href="https://contributors.top/">contributors.top</a>. One letter more, the same rankings.</p>
+  <p><a class="go" id="go" href="https://contributors.top/">Open contributors.top</a></p>
+
+  <h2>Fix your badge</h2>
+  <p>Badges with the old address have stopped working. Paste your badge code, or your whole README, and copy it back with the new address.</p>
+  <label for="old">Old code</label>
+  <textarea id="old" rows="5" spellcheck="false" autocomplete="off" placeholder="[![contributor.top](https://img.shields.io/endpoint?url=…"></textarea>
+  <p id="status" class="muted" role="status"></p>
+  <div id="result" hidden>
+    <label for="new">New code</label>
+    <textarea id="new" rows="5" readonly spellcheck="false"></textarea>
+    <button type="button" id="copy">Copy</button>
+  </div>
+  <p class="muted">Nothing you paste leaves this page. No code at hand? <a href="https://contributors.top/badge/">Get a new badge</a>.</p>
+  <noscript><p>Without JavaScript: replace <code>contributor.top</code> with <code>contributors.top</code> everywhere in the code.</p></noscript>
+</main>
+</body>
+</html>
